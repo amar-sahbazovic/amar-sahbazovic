@@ -1,18 +1,49 @@
-# 💫 About Me:
-I'm currently learning about Systems Engineering, Quantitative Trading, and sports analytics. Fun fact: I am a rocketry fan and even got my L1 Certification<br>
+<p align="center">
+  <img src="images/header.svg" alt="Hey, I'm Amar. Aerospace software engineer focused on AI product management." width="100%">
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/amar-%C5%A1ahbazovi%C4%87-9b11a4259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amar-sahbazovic-9b11a4259/) 
+I spend my free time building and shipping products of my own and figuring out what's actually worth building.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AmarC0des&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=AmarC0des&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AmarC0des&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+My day job is ground software simulations for fluid mechanics and avionics, requirements traceability, and live launch operations support. A lot of that comes down to asking whether the thing actually does what we said it would.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AmarC0des&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Things I've built
+
+### 🎮 Snow Day (Roblox)
+<!-- TODO add a screenshot: <img src="images/snow-day.png" width="560" alt="Snow Day"> -->
+A snowball-fight game set on a plowed snow pile, based on the townhome park I grew up near. I run a small Roblox studio, Unblocked Interactive, which is where I get the fastest read on whether an idea works with real players. The code isn't public but the game is playable.
+**Play it** → Snow Day · Studio page <!-- TODO add Roblox links -->
+
+### ⚽ FPL Draft Scouting Bot
+**Problem.** Fantasy Premier League Draft decisions eat a lot of time, and I was making them off vibes.
+**What it does.** A Python bot on GitHub Actions that scouts waiver options and sends me a shortlist.
+**What I'm working on.** Making it usable by my league's Discord without any setup, and checking its picks against real points.
+→ Repo <!-- TODO add repo link -->
+
+### 🛰️ Ken (in progress)
+A lightweight requirements assistant for systems engineers. It's meant for small teams and quick reviews, where a full requirements platform is more than you need.
+
+---
+
+## Currently
+
+- Getting through the CU Boulder program while working full time
+- Using LLMs a lot, both at work and on my own projects, and paying more attention to where they break
+- Wanting to start an open-source MIL-STD-1553 bus simulator, haven't started yet
+
+## Outside of work
+
+L1 rocketry certified. I grew up playing soccer and still think about tactics way too much.
+
+<!--
+Notes for me, delete before publishing
+- repo name must exactly match GitHub username (amar-sahbazovic) or this won't show on the profile
+- upload images/header.svg into the repo (images folder) or the banner won't load
+- TODO: email button, Roblox links, FPL repo link, Snow Day screenshot
+- later idea: auto-updating "Latest write-ups" list once there are case studies
+-->
