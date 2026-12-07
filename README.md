@@ -36,7 +36,6 @@ A lightweight requirements assistant for systems engineers. It's meant for small
 
 - Getting through the CU Boulder program while working full time
 - Using LLMs a lot, both at work and on my own projects, and paying more attention to where they break
-- Wanting to start an open-source MIL-STD-1553 bus simulator, haven't started yet
 
 ## Outside of work
 
